@@ -26,6 +26,38 @@
     * no
         * best effort
         * should produce fastest code (?)
+        * how to eval?
+            *why not just make every program "0.0"?
 
+We should shoot for (Yes, Yes) -- proving equivalent over reals and proving the error is reduced, then we relax constraints to explore full space.
+
+Need to consider "bigfloats" and continued fractions.  Why wouldn't programmer just use these?  Presumably efficiency.  Need to consider this when asking who tool is for.  How do we eval vs. these?
+
+What about float optimizations in GCC?  Can we help there?
+* historically, gcc has screwed this up with associativity
+* seems harder dealing with arbitrary code from the wild
+* ensure not using SSE when error is important?
+* drop doubles to floats when error doesn't matter?
+
+Example analysis:
+```
+  (e^x - 1)/x
+vs.
+  (let y = e^x in (y - 1)/log(y)
+```
+
+Related work:
+* Zhendon Su POPL 13
+    * http://www.cs.ucdavis.edu/~su/publications/popl13.pdf
+* Kahan
+    * http://www.cs.berkeley.edu/~wkahan/
+* gotoblas
+    * http://c2.com/cgi/wiki?GotoBlas
+    * http://www.tacc.utexas.edu/tacc-projects/gotoblas2/
+    * http://www.openblas.net/
+* atlas
+    * http://math-atlas.sourceforge.net/
+* fftw (?)
+    * http://www.fftw.org/
 
 ### **TODO**
