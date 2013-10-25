@@ -46,6 +46,11 @@ vs.
   (let y = e^x in (y - 1)/log(y)
 ```
 
+We can generate code which depends on dynamic properties
+* test for which regime this run is in
+* use version of the program most robust for this run
+* e.g. quadratic equation, `if(abs(a-c) < N) { QE1 } else { QE2 }`
+
 Related work:
 * Zhendon Su POPL 13
     * http://www.cs.ucdavis.edu/~su/publications/popl13.pdf
