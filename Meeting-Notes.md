@@ -43,7 +43,7 @@ Example analysis:
 ```
   (e^x - 1)/x
 vs.
-  (let y = e^x in (y - 1)/log(y)
+  let y = e^x in (y - 1)/log(y)
 ```
 
 We can generate code which depends on dynamic properties
