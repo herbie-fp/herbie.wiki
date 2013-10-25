@@ -66,3 +66,4 @@ Related work:
     * http://www.fftw.org/
 
 ### **TODO**
+Prototype pattern matcher to search through equiv exprs over reals
