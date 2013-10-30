@@ -1,3 +1,19 @@
+## 2013-10-30 @ 10:30am
+Pavel prototype pretty sweet for our one example.
+
+Need more diversity in synthesizer.
+
+Guide by benchmarks drawn from:
+* Examples out of our heads
+    * quadratic equation
+* JS code on le interwebs
+    * Pavel looking at math.js
+* Examples from numerical methods texts
+    * [Numerical Computing with MATLAB](http://www.mathworks.com/moler/chapters.html) (available online)
+    * [Numerical Methods for Scientists and Engineers](http://www.amazon.com/Numerical-Methods-Scientists-Engineers-Mathematics/dp/0486652416/ref=sr_1_1?ie=UTF8&qid=1383173013&sr=8-1)
+* Talk to people at UW who actually do this stuff
+    * applied math / physics
+
 ## 2013-10-25 @ 9:30am
 2D conceptual framework:
 * (A) equiv over R vs. (B) float error reduced
