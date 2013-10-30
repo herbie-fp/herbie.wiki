@@ -1,4 +1,4 @@
-## 2013-10-30 @ 10:30am
+## 13-10-30 @ 10:30am
 Pavel prototype pretty sweet for our one example.
 
 Need more diversity in synthesizer.
@@ -14,7 +14,7 @@ Guide by benchmarks drawn from:
 * Talk to people at UW who actually do this stuff
     * applied math / physics
 
-## 2013-10-25 @ 9:30am
+## 13-10-25 @ 9:30am
 2D conceptual framework:
 * (A) equiv over R vs. (B) float error reduced
 * A handled by CAS, B seems harder
