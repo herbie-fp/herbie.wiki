@@ -1,3 +1,18 @@
+## 13-11-06 @ 10:30am
+
+* Pavel added cost modeling to help guide search
+* A couple new ideas
+  - introducing branches to allow for different regimes. 
+    + how to generate branch expression?
+  - what would we need to generate kahan summation?
+    + keep it simple: new mode for functions folded over a list
+    + rewrite rule to generate the body of the loop
+* New/more sources of benchmarks
+  - James to type up some stuff from Hamming
+  - Akshay to put in some logistic regression stuff
+  - Ask ML students for code?
+  - Talk to Carlos/other faculty with examples?
+
 ## 13-10-30 @ 10:30am
 Pavel prototype pretty sweet for our one example.
 
