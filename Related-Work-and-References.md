@@ -1,4 +1,6 @@
 ## Things to look at
+* "Handbook of floating point computation", http://link.springer.com/book/10.1007%2F978-0-8176-4705-6
+* Gappa: http://gappa.gforge.inria.fr/ and http://lipforge.ens-lyon.fr/projects/gappa/
 * Kahan: http://www.cs.berkeley.edu/~wkahan/
 * gotoblas:
   - http://c2.com/cgi/wiki?GotoBlas
