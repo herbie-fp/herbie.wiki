@@ -8,6 +8,7 @@
   - http://www.openblas.net/
 * atlas: http://math-atlas.sourceforge.net/
 * fftw (?) http://www.fftw.org/
+* On compilers automatically extending precision: http://possiblywrong.wordpress.com/2013/11/15/floating-point-equality-its-worse-than-you-think/
 
 ## Related Work
 * Barr, et al. _Automatic Detection of Floating-Point Exceptions_. POPL '13.
