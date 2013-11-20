@@ -1,3 +1,1 @@
-We should probably talk to these people:
-    * http://www.arithsymposium.org/
-though not a prime target for our main results.
+We should probably talk to the [ARITH](http://www.arithsymposium.org/) people, though not a prime target for our main results.
