@@ -12,6 +12,8 @@
     * http://possiblywrong.wordpress.com/2013/11/15/floating-point-equality-its-worse-than-you-think/
 * Astree which does some floating point stuff
     * http://www.astree.ens.fr/
+* A Formally-Verified C Compiler Supporting Floating-Point Arithmetic
+    * http://hal.inria.fr/hal-00743090
 
 ## Related Work
 * Barr, et al. _Automatic Detection of Floating-Point Exceptions_. POPL '13.
