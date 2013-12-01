@@ -33,9 +33,10 @@
   - http://randomascii.wordpress.com/2012/03/21/intermediate-floating-point-precision/
   - http://www.parashift.com/c++-faq-lite/floating-point-arith2.html
   - http://caml.inria.fr/pub/ml-archives/caml-list/1999/02/c1eef92e771b071bdb41d787d3c02235.en.html
-* [randomascii series on fp](http://randomascii.wordpress.com/category/floating-point/)
+* [randomascii series on floating point](http://randomascii.wordpress.com/category/floating-point/)
   - [Floating-Point Determinism](http://randomascii.wordpress.com/2013/07/16/floating-point-determinism/)
 * [What Every Computer Scientist Should Know About Floating-Point Arithmetic](http://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
+* [Table Maker's Dilemma](http://perso.ens-lyon.fr/jean-michel.muller/Intro-to-TMD.htm)
 
 ## People ##
 
