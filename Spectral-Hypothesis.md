@@ -1,0 +1,1 @@
+The spectral hypothesis claims that programs which implement a given specification form discrete clusters along the precision axis. Essentially it claims that improving the numerical accuracy of a program requires a few large steps, not many small ones.
