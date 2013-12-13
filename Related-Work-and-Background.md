@@ -25,6 +25,7 @@
 
 * Hamming. _Numerical Methods for Scientists and Engineers_. Dover 1973.
 * Muller, et al. _Handbook of Floating-Point Arithmetic_. Springer 2010.
+* Higham, _Accuracy and Stability of Numerical Algorithms_. SIAM 2002. <http://epubs.siam.org/doi/book/10.1137/1.9780898718027>
 
 ## Misc Web ##
 
