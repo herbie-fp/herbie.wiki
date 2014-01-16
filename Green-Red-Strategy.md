@@ -13,14 +13,14 @@ Direct dependency, it appears, is actually fairly straightforward to determine. 
 
 Past this, though, it gets tricky. Obviously the last change which causes the pattern to immediately be matched is a dependency of the pattern matching change, but what of other, earlier changes which operate on other parts of the pattern? For example, suppose we have the rules:
 
-  1. (- (+ a b) (- a b)) => (* 2 b)
-  2. (+ a (- b)) => (- a b)
-  3. (+ a b) => (+ b a)
+  1. `(- (+ a b) (- a b))` → `(* 2 b)`
+  2. `(+ a (- b))` → `(- a b)`
+  3. `(+ a b)` → `(+ b a)`
 
-And we start with the expression (- (+ y x) (+ x (-y))). It becomes 
+And we start with the expression `(- (+ y x) (+ x (-y)))`. It becomes 
 
-  * (- (+ x y) (+ x (-y))) by rule #3,
-  * (- (+ x y) (- x y)) by rule #2, and finally
-  * (* 2 y) by rule #1.
+  * `(- (+ x y) (+ x (-y)))` by rule #3,
+  * `(- (+ x y) (- x y))` by rule #2, and finally
+  * `(* 2 y)` by rule #1.
 
-Let's suppose that by eliminating a variable, the last change significantly reduced error, making it a green change. We know that the second change is a direct dependency of our new green change since before the second change, the expression was (- (+ x y) (+ x (-y))), which did not match the pattern (- (+ a b) (- a b)), but after the change the expression was (- (+ x y) (- x y)), which did match the pattern. Therefore, the second change is an orange change. Consider, also, that we can tell intuitively that the first change is also a direct dependency of the green change, making it an orange change, since without that change the expression would have been (- (+ y x) (- x y)), which does not match the pattern. However, if we are only going off the rule that a direct dependency is a change that, before the change the pattern was not matched for the dependent change, but afterwards it was, this first change will not be considered a direct dependency of the green change. The second change, a confirmed orange change, also does not depend on the first change, since they operate on different parts of the expression. Therefore, this method is not sufficient to identify the first change as orange, and is therefore not sufficient for out purposes.
+Let's suppose that by eliminating a variable, the last change significantly reduced error, making it a green change. We know that the second change is a direct dependency of our new green change since before the second change, the expression was `(- (+ x y) (+ x (-y)))`, which did not match the pattern `(- (+ a b) (- a b))`, but after the change the expression was `(- (+ x y) (- x y))`, which did match the pattern. Therefore, the second change is an orange change. Consider, also, that we can tell intuitively that the first change is also a direct dependency of the green change, making it an orange change, since without that change the expression would have been `(- (+ y x) (- x y))`, which does not match the pattern. However, if we are only going off the rule that a direct dependency is a change that, before the change the pattern was not matched for the dependent change, but afterwards it was, this first change will not be considered a direct dependency of the green change. The second change, a confirmed orange change, also does not depend on the first change, since they operate on different parts of the expression. Therefore, this method is not sufficient to identify the first change as orange, and is therefore not sufficient for our purposes.
