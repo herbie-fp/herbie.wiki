@@ -98,3 +98,33 @@ Related work:
 
 ### **TODO**
 Prototype pattern matcher to search through equiv exprs over reals
+
+## 14-01-27 @ 4:30pm
+
+* Talked about the history of changes on each rule
+** Current implementation gives the input expression and the output expression for each rule
+** Might be better to have the name of the rule and the bindings.
+* Discussed POPL
+** Might be possible to take benchmarks from Darulova et al.
+** Should be easy to improve on some of their implementations
+* Discussed Mark (met at POPL) who wants to work on the same problem
+** *Resolved: talk to Zach about it*
+* Errors becoming a list, not the max-error
+** Probably want summaries anyway
+** The exp example no longer strictly improves with the "correct" version
+** The old version is better for large negative numbers (NaN v. 0)
+** Inferring regime changes should be possible now
+* Talked about red/green strategy
+** What should "green" mean in the context of the errors at each point
+** Is being worse at one point sufficient to be not green? If not, how many is too many?
+** Which steps should be "green"? `(1 + x) - x)` → `1 + (x - x)` is clearly green, but the inversion on the square root example is not.
+* Talked about focusing
+** Right now, the focusing is separate from the brute-force search
+** It'd be nice to have some sort of top-level driver that decided when to focus, when to brute-force, and would keep track of the "green" versions of a program.
+* Talked about representing rules
+** We want an explicit representation of rules
+** This lets us get a list of bindings
+** We'll need to write our own pattern matcher for that, it looks like
+** We can also compute how a pattern match transforms locations
+** For example, `(a + b) + c` → `a + (b + c)` changes the path into `b` from `(1 2 …)` to `(2 1 …)`
+** Also, representing locations as indices instead of car/cdr pairs might be good. Then again, maybe not.
