@@ -1,5 +1,6 @@
 ## Papers ##
 
+* [_Software Model Checking the Precision of Floating-Point Programs_](http://www.cs.colorado.edu/~srirams/papers/floatPtPaper09.pdf).
 * [_A Formally-Verified C Compiler Supporting Floating-Point Arithmetic_](http://hal.inria.fr/hal-00743090). ARITH '13.
   - Sylvie Boldo, Jacques-Henri Jourdan, Xavier Leroy, Guillaume Melquiond
 * [_Automatic Detection of Floating-Point Exceptions_](http://www.cs.ucdavis.edu/~su/publications/popl13.pdf). POPL '13.
