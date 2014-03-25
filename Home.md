@@ -1,6 +1,6 @@
 You're probably looking for the [Meeting Notes](https://github.com/uw-plse/casio/wiki/Meeting-Notes).
 
-Some current tasks are:
+Some older pages are:
 
 * Eliminating useless changes (often introduced by brute force), described in [Green-Red strategy](https://github.com/uw-plse/casio/wiki/Green-Red-Strategy).
 
