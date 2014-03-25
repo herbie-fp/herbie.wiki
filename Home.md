@@ -6,4 +6,4 @@ Some current tasks are:
 
 Also useful is
 
-* The [https://github.com/uw-plse/casio/wiki/Related-Work-and-Background](Related Work) page
+* The [Related Work](https://github.com/uw-plse/casio/wiki/Related-Work-and-Background) page
