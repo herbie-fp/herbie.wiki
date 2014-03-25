@@ -40,6 +40,7 @@
   - [Floating-Point Determinism](http://randomascii.wordpress.com/2013/07/16/floating-point-determinism/)
 * [What Every Computer Scientist Should Know About Floating-Point Arithmetic](http://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
 * [Table Maker's Dilemma](http://perso.ens-lyon.fr/jean-michel.muller/Intro-to-TMD.htm)
+* [The Patriot missle failure](http://ima.umn.edu/%7Earnold/disasters/patriot.html)
 
 ## People ##
 
