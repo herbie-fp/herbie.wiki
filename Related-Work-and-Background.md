@@ -1,3 +1,7 @@
+## bitcoin fp issues ##
+
+https://bitcointalk.org/index.php?topic=13837.0
+
 ## Papers ##
 
 * [_Software Model Checking the Precision of Floating-Point Programs_](http://www.cs.colorado.edu/~srirams/papers/floatPtPaper09.pdf).
