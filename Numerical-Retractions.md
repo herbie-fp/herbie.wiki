@@ -8,3 +8,4 @@
 
 [Replication with Attention to Numerical Accuracy](http://pan.oxfordjournals.org/content/11/3/302.full.pdf)
 
+[The Numerical Reliability of Econometric Software](http://www.ucl.ac.uk/~uctpbss/ice2011/reading/McCulloughVinodJEL1999.pdf)
