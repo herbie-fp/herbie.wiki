@@ -1,3 +1,7 @@
+## DOE Mini-apps ##
+
+http://www.sandia.gov/~maherou/docs/MantevoOverview.pdf
+
 ## bitcoin fp issues ##
 
 https://bitcointalk.org/index.php?topic=13837.0
