@@ -10,4 +10,4 @@ Simultaneously, watch the Slack for nightly results. The nightlies aren't pass/f
 
 When your PR is reviewed, make sure to go over any comments. If you make the recommended changes, press "Resolve comment" to make the comment go away, or you can discuss the comment further. If your PR is "approved" that means that, once you've looked at remaining comments, passed tests, and gotten a good nightly result, you can merge. You press the merge button, not the reviewer.
 
-If your PR isn't approved, keep working with the reviewer to address comments and get it merged. It's a good idea to work through remaining issues in an implementors' meeting.
+If your PR isn't approved, keep working with the reviewer to address comments and get it merged. It's a good idea to work through remaining issues in an implementors' meeting. When you think they're all addressed, press the "Re-request review" button in Github to notify the reviewer that you're done and want another review.
