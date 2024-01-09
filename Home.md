@@ -2,9 +2,9 @@ Most of the pages on this Wiki are very old, but I'm going to try to use this to
 
 # Contributing code
 
-To get your code merged, you have to make a branch on this repository (*not a fork*), push your code there, and make a pull request. In the pull request description, describe the goal of the PR, any background on how things currently work, and then what your changes are. It should be a paragraph or two for non-trivial changes.
+To get your code merged, you have to make a branch on this repository (*not a fork*), push your code there, and make a pull request. In the pull request description, describe the goal of the PR, any background on how things currently work, and then what your changes are. It should be a paragraph or two for non-trivial changes. Check the diff to make sure you didn't include unnecessary files or changes. Add someone senior that makes sense as a reviewer.
 
-Check the diff to make sure you didn't include unnecessary files or changes. Add someone senior that makes sense as a reviewer. Also check the "Github Action" CI results. You should pass all of them. Your code likely won't be reviewed if the tests fail.
+Check the "Github Action" CI results. You should pass all of them. Your code likely won't be reviewed if the tests fail.
 
 Simultaneously, watch the Slack for nightly results. The nightlies aren't pass/fail; it depends on what your change is trying to accomplish. If it's a refactor, you probably want identical results to `main`. If it's a pure optimization, you probably want identical results and a faster runtime. If it's some other change, investigate the effects using the built-in nightly diff tools and confirm that the results are what you expected (the change first when you want it to) and that there aren't regressions (find all regressions & investigate). Add a comment to the PR with the results from the nightlies.
 
